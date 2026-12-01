@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Florista - Escolha com Imagens</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <section class="container my-5">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://i.pinimg.com/1200x/c2/b6/34/c2b6349895f0494a84ecb9ddd120bd33.jpg" alt="Flores Coloridas">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Flores coloridas</h5>
+            <p class="card-text">Flores coloridas para deixar qualquer ambiente mais alegre e bonito.</p>
+            <button type="button" class="btn btn-success mt-auto" data-bs-toggle="modal" data-bs-target="#modalEscolherFlores">
+              Saiba mais
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://i.pinimg.com/736x/d0/b6/3f/d0b63f0218be9a51ecfead6ad5dd2082.jpg" class="card-img-top" alt="Buquês">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Buquês</h5>
+            <p class="card-text">Buquês preparados para presentear pessoas especiais em diferentes ocasiões.</p>
+            <button type="button" class="btn btn-success mt-auto" data-bs-toggle="modal" data-bs-target="#modalEscolherFlores">
+              Saiba mais
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://i.pinimg.com/736x/6c/b3/38/6cb3385fc839627be6a9637bb9b086ae.jpg" class="card-img-top" alt="Arranjos">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Arranjos</h5>
+            <p class="card-text">Arranjos de flores para decorar ambientes e deixar ocasiões ainda mais especiais.</p>
+            <button type="button" class="btn btn-success mt-auto" data-bs-toggle="modal" data-bs-target="#modalEscolherFlores">
+              Saiba mais
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COPIAR E COLAR -->
+  <div class="modal fade" id="modalEscolherFlores" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title" id="modalLabel">Clique nas Flores que deseja no seu Arranjo / Buquê</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        
+        <form action="#contato" method="GET">
+          <div class="modal-body">
+            <p class="text-muted mb-3">Pode selecionar várias opções clicando diretamente na imagem da flor:</p>
+            
+        >
+            <div class="row g-3">
+              
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor1" name="flor" value="Rosas">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor1">
+                  <img src="https://i.pinimg.com/1200x/98/09/c5/9809c5cc168df32c0034aadff18242fe.jpg" class="img-fluid rounded mb-2 option-img" alt="Rosas">
+                  <span class="d-block fw-bold text-dark">Rosas Vermelhas</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor2" name="flor" value="Girassóis">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor2">
+                  <img src="https://i.pinimg.com/1200x/b8/74/da/b874da3e8db76863ba3d3191d927603e.jpg" class="img-fluid rounded mb-2 option-img" alt="Girassóis">
+                  <span class="d-block fw-bold text-dark">Girassóis</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor3" name="flor" value="Lírios Brancos">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor3">
+                  <img src="https://i.pinimg.com/1200x/ed/c1/d9/edc1d9998253b65ddeffdf3471385f41.jpg" class="img-fluid rounded mb-2 option-img" alt="Lírios">
+                  <span class="d-block fw-bold text-dark">Lírios Brancos</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor4" name="flor" value="Tulipas">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor4">
+                  <img src="https://i.pinimg.com/736x/a0/47/49/a047498c0760dadc4e6498c8e7858fff.jpg" class="img-fluid rounded mb-2 option-img" alt="Tulipas">
+                  <span class="d-block fw-bold text-dark">Tulipas Rosas</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor5" name="flor" value="Orquídeas">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor5">
+                  <img src="https://i.pinimg.com/736x/f5/cd/e6/f5cde61452e5866ade2275afe5818c9b.jpg" class="img-fluid rounded mb-2 option-img" alt="Orquídeas">
+                  <span class="d-block fw-bold text-dark">Orquídeas</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor6" name="flor" value="Margaridas">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor6">
+                  <img src="https://i.pinimg.com/736x/43/3f/94/433f94909fc8b0762df2265be373194c.jpg" class="img-fluid rounded mb-2 option-img" alt="Margaridas">
+                  <span class="d-block fw-bold text-dark">Margaridas</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <input type="checkbox" class="btn-check" id="flor7" name="flor" value="Rabo-de-Lebre">
+                <label class="btn btn-outline-success w-100 p-2 shadow-sm option-card" for="flor7">
+                  <img src="https://i.pinimg.com/736x/6e/b5/b1/6eb5b1f3af19bbbb30803e3af49bc43a.jpg" class="img-fluid rounded mb-2 option-img" alt="Rabo-de-Lebre">
+                  <span class="d-block fw-bold text-dark">Rabo-de-Lebre </span>
+                </label>
+              </div>
+
+            </div>
+          </div>
+          
+          <div class="modal-footer bg-light">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Fechar</button>
+            <button type="submit" class="btn btn-success" data-bs-dismiss="modal">Ir para o Contato</button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- SECÇÃO DE CONTATO / FINALIZAR PEDIDO -->
+  <section id="contato" class="py-5 bg-light border-top">
+    <div class="container" style="max-width: 600px;">
+      <h2 class="text-center text-success mb-3">Finalizar Pedido</h2>
+      <p class="text-center text-muted mb-4">Preencha os seus dados para confirmar a encomenda das flores escolhidas.</p>
+
+      <form action="#" method="POST" class="card p-4 shadow-sm border-0">
+        <div class="mb-3">
+          <label for="nome" class="form-label fw-bold">Nome Completo</label>
+          <input type="text" class="form-control" id="nome" placeholder="Introduza o seu nome" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="telefone" class="form-label fw-bold">Telefone / WhatsApp</label>
+          <input type="tel" class="form-control" id="telefone" placeholder="(00) 00000-0000" required>
+        </div>
+        <div class="mb-3">
+    <label for="enderecoPedido" class="form-label">
+        Endereço de entrega
+    </label>
+
+    <div class="mb-3">
+    <label for="enderecoPedido" class="form-label fw-bold">Endereço de Entrega</label>
+    <input
+        type="text"
+        class="form-control"
+        id="enderecoPedido"
+        name="enderecoPedido"
+        placeholder="Digite seu endereço completo"
+        required>
+  </div>
+
+        <div class="mb-3">
+          <label for="mensagem" class="form-label fw-bold">Observações do Arranjo</label>
+          <textarea class="form-control" id="mensagem" rows="3" placeholder="Insira detalhes sobre embalagem, cartões ou horário de entrega..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100 fw-bold">Enviar Pedido</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-success text-white text-center p-4">
+    <p class="m-0">&copy; Florista. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

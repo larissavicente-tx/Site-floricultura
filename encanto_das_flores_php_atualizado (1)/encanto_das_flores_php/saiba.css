@@ -1,0 +1,57 @@
+/* ROLAGEM SUAVE */
+html {
+  scroll-behavior: smooth;
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15) !important;
+}
+
+.option-img {
+  height: 110px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.option-card {
+  border-width: 2px;
+  transition: all 0.2s ease-in-out;
+  background-color: #ffffff;
+}
+
+.option-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.btn-check:checked + .option-card {
+  background-color: #e8f5e9 !important;
+  border-color: #198754 !important;
+}
+
+/* BOTÕES VERDES */
+.btn-success {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.btn-success:hover {
+  background-color: #146c43;
+  border-color: #13653f;
+}
+
+#contato {
+  scroll-margin-top: 20px;
+}

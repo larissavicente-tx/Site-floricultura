@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* TÍTULO */
+
+.titulo-contato {
+    padding: 60px 20px 40px;
+}
+
+.titulo-contato h1 {
+    color: #198754;
+    font-size: 40px;
+}
+
+.titulo-contato p {
+    font-size: 18px;
+}
+
+
+/* FORMULÁRIO */
+
+.formulario {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+
+    background-color: #f8f9fa;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.formulario h2 {
+    color: #198754;
+}
+
+.formulario p {
+    margin-bottom: 25px;
+}
+
+
+/* BOTÕES */
+
+.btn {
+    margin-right: 5px;
+}
+
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+}
+
+.informacoes h2 {
+    color: #198754;
+    margin-bottom: 25px;
+}
